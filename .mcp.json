@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "allius": { "type": "http", "url": "https://allius.app/mcp" }
+  }
+}

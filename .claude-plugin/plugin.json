@@ -1,0 +1,10 @@
+{
+  "name": "allius",
+  "version": "1.0.0",
+  "description": "Keeps names, emails, phone and card numbers out of what your agent sends: hides them before text leaves, puts them back in the answer, and checks actions against your data rules.",
+  "author": { "name": "Allius", "url": "https://allius.app" },
+  "homepage": "https://allius.app/developers/mcp",
+  "repository": "https://github.com/secureaione-jpg/allius-agent-kit",
+  "license": "MIT",
+  "keywords": ["privacy", "pii", "redaction", "data-loss-prevention", "security", "mcp"]
+}

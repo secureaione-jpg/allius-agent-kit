@@ -1,0 +1,11 @@
+{
+  "name": "allius",
+  "owner": { "name": "Allius", "url": "https://allius.app" },
+  "plugins": [
+    {
+      "name": "allius",
+      "source": "./",
+      "description": "Hide private details before your agent sends them, and check its actions against your data rules."
+    }
+  ]
+}

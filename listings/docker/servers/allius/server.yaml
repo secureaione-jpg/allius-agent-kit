@@ -1,0 +1,23 @@
+name: allius
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: security
+  tags:
+    - security
+    - privacy
+    - pii
+    - redaction
+    - remote
+about:
+  title: Allius
+  description: Hide names, emails, phone and card numbers before they reach a model, then put them back in the answer
+  icon: https://allius.app/logo_mark.png
+remote:
+  transport_type: streamable-http
+  url: https://allius.app/mcp
+oauth:
+  - provider: allius
+    secret: allius.personal_access_token
+    env: ALLIUS_PERSONAL_ACCESS_TOKEN

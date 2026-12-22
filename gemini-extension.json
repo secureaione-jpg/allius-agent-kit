@@ -1,0 +1,9 @@
+{
+  "name": "allius",
+  "version": "1.0.0",
+  "description": "Hide names, emails, phone and card numbers before they reach a model, and put them back in the answer.",
+  "mcpServers": {
+    "allius": { "httpUrl": "https://allius.app/mcp" }
+  },
+  "contextFileName": "GEMINI.md"
+}
