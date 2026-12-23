@@ -31,5 +31,6 @@ https://allius.app/console.
 - `.claude-plugin/`, `.mcp.json`: the Claude Code plugin and its marketplace
 - `gemini-extension.json`, `GEMINI.md`: the Gemini CLI extension
 - `skills/allius-private-data/SKILL.md`: when and how an agent should use Allius
+- `examples/`: copy-paste code for curl, Python, TypeScript, the OpenAI Agents SDK and LangChain
 
 MIT licensed. Privacy policy: https://allius.app/privacy-policy
